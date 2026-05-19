@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lámpa Játék</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scanlines"></div>
+    <div class="container">
+      <header>
+        <h1>Lámpa Játék</h1>
+        <div class="subtitle">kapcsold le az összes lámpát</div>
+      </header>
+
+      <div class="controls">
+        <div class="size-control">
+          <label for="gridSize">méret:</label>
+          <select id="gridSize">
+            <option value="3">3 × 3</option>
+            <option value="4">4 × 4</option>
+            <option value="5" selected>5 × 5</option>
+            <option value="6">6 × 6</option>
+            <option value="7">7 × 7</option>
+          </select>
+        </div>
+        <button class="btn" id="ujJatek">↺ Új játék</button>
+      </div>
+
+      <div class="stats">
+        <div>
+          <span>lépések</span>
+          <span class="stat-val" id="stepCount">0</span>
+        </div>
+        <div>
+          <span>aktív lámpák</span>
+          <span class="stat-val" id="activeCount">0</span>
+        </div>
+      </div>
+
+      <div class="board-wrapper">
+        <div class="board" id="board"></div>
+        <div class="board-overlay" id="boardOverlay"></div>
+      </div>
+
+      <div class="win-banner" id="winBanner">
+        <div class="win-title">Hurrá, meghosszabítottad a Föld életét!</div>
+        <div class="win-sub" id="winSub"></div>
+      </div>
+    </div>
+
+    <script src="Lampa.js"></script>
+    <script src="JatekTer.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
